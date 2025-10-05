@@ -1,0 +1,27 @@
+
+---- 2025-08-28 20:13:33.242637 ----
+Image: C:\Users\muthu\PlatePlanner\Cam\images\image.png
+refrigerator: 68.30%
+shopping_basket: 9.67%
+grocery_store: 6.56%
+
+
+
+---- 2025-08-28 20:14:45.754184 ----
+Image: C:\Users\muthu\PlatePlanner\Cam\images\image2.png
+cucumber: 46.67%
+corn: 5.85%
+zucchini: 5.06%
+
+
+---- 2025-08-28 20:45:46.601072 ----
+Image: C:\Users\muthu\PlatePlanner\Cam\images\image.png
+refrigerator: 68.30%
+shopping_basket: 9.67%
+grocery_store: 6.56%
+
+---- 2025-08-28 20:45:46.818903 ----
+Image: C:\Users\muthu\PlatePlanner\Cam\images\image2.png
+cucumber: 46.67%
+corn: 5.85%
+zucchini: 5.06%

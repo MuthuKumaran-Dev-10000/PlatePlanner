@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Timeline Table</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 1200px;
+            background-color: white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            border-radius: 0.75rem; /* rounded-xl */
+            overflow: hidden; /* Ensures rounded corners apply to table content */
+        }
+        th, td {
+            text-align: left;
+            padding: 1rem 1.5rem; /* px-6 py-4 */
+            border-bottom: 1px solid #e2e8f0; /* slate-200 */
+        }
+        th {
+            background-color: #f1f5f9; /* slate-100 */
+            font-weight: 600; /* semibold */
+            color: #475569; /* slate-600 */
+            font-size: 0.875rem; /* text-sm */
+            text-transform: uppercase;
+            letter-spacing: 0.05em; /* tracking-wider */
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        td {
+            color: #334155; /* slate-700 */
+            font-size: 0.9375rem; /* slightly larger than text-sm */
+            line-height: 1.5;
+        }
+        td:first-child {
+            font-weight: 500; /* medium */
+            color: #1e293b; /* slate-900 */
+            width: 10%; /* Adjust width for "Weeks" column */
+        }
+        td:nth-child(2) {
+            font-weight: 600; /* semibold */
+            width: 25%; /* Adjust width for "Task Focus" column */
+        }
+        td:last-child {
+            width: 65%; /* Adjust width for "Action Items" column */
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Weeks</th>
+                <th>Task Focus</th>
+                <th>Action Items</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1-2</td>
+                <td>Node-RED Simulation Setup</td>
+                <td>Simulate fridge pressure & temperature sensor data using Node-RED inject nodes. Set up MQTT nodes for publishing/subscribing test data.</td>
+            </tr>
+            <tr>
+                <td>3-4</td>
+                <td>MQTT Communication Layer</td>
+                <td>Configure Mosquitto broker. Establish message flow: Node-RED (simulated sensors) → MQTT → backend subscriber. Validate data consistency and timestamps.</td>
+            </tr>
+            <tr>
+                <td>5-6</td>
+                <td>Database & Data Handling</td>
+                <td>Connect MQTT subscriber to a database (InfluxDB/Firebase/MongoDB). Define schema for fridge & plate sensor data. Implement data validation and cleaning logic.</td>
+            </tr>
+            <tr>
+                <td>7-8</td>
+                <td>AI Model Fine-Tuning</td>
+                <td>Collect vegetable image dataset. Fine-tune image recognition model (e.g., TensorFlow/PyTorch) for classification. Integrate model inference inside Node-RED/Backend.</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>ThingSpeak API Integration</td>
+                <td>Forward MQTT + ML outputs (pressure, temperature, recognized vegetables) to ThingSpeak. Map fields appropriately.</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>Backend & Dashboard</td>
+                <td>Build Node.js/Express backend for sensor + AI data. Create visualization dashboard (charts, logs, recognition results, alerts).</td>
+            </tr>
+            <tr>
+                <td>11</td>
+                <td>Testing & Optimization</td>
+                <td>Conduct end-to-end test: Node-RED simulated data → MQTT → DB → AI model → ThingSpeak → dashboard. Optimize latency & inference accuracy.</td>
+            </tr>
+            <tr>
+                <td>12</td>
+                <td>Deployment & Documentation</td>
+                <td>Deploy system on Raspberry Pi/Cloud. Write documentation: setup, APIs, ML model training steps, and troubleshooting. Final demo.</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
